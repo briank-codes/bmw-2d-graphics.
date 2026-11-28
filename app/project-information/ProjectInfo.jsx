@@ -17,7 +17,7 @@ const DETAILS = [
   ["Unit", "Digital Graphics and Communication"],
   ["Unit code", "COMM 412"],
   ["Lecturer", "Mr. Manoah Mukhwana"],
-  ["Task", "Group Assignments"],
+  ["Task", "Group Assignment"],
 ];
 
 const MEMBERS = [

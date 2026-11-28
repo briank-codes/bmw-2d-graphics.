@@ -58,6 +58,7 @@ export default function ProjectInfo() {
         <a href="/#home" aria-label="BMW home"><Roundel /></a>
         <nav className="nav-links" aria-label="Main">
           {LINKS.map(([l, h]) => <a key={h} href={h}>{l}</a>)}
+          <a href="/project-information">Group Details</a>
         </nav>
         <button className="burger" aria-label="Toggle menu" aria-expanded={open} onClick={() => setOpen(!open)}>
           <span /><span />

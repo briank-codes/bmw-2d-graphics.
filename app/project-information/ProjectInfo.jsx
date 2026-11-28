@@ -14,10 +14,10 @@ const LINKS = [
 const DETAILS = [
   ["University", "Laikipia University"],
   ["Course", "Bachelor of Arts (Communication and Media)"],
-  ["Unit", "Research Project"],
-  ["Unit code", "COMM 415"],
-  ["Lecturer", "Dr. Pauline Ndoro"],
-  ["Task", "Research Proposal"],
+  ["Unit", "Digital Graphics and Communication"],
+  ["Unit code", "COMM 412"],
+  ["Lecturer", "Mr. Manoah Mukhwana"],
+  ["Task", "Group Assignments"],
 ];
 
 const MEMBERS = [

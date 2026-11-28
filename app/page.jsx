@@ -1,5 +1,6 @@
 "use client";
 import { useState, useEffect } from "react";
+import m from "./motion.module.css";
 
 const IMG = {
   hero: "/images/hero.jpg",
@@ -187,6 +188,20 @@ export default function Page() {
             <path d="M350 70h100" stroke="#fff" strokeDasharray="6 6" strokeWidth="2" />
             <text x="240" y="76" textAnchor="middle" fill="#fff" fontSize="14">BATTERY</text>
           </svg>
+        </section>
+
+        <section id="motion" className={m.motion} aria-labelledby="motion-title">
+          <div className={m.inner}>
+            <p className={`${m.eyebrow} ${m.rise}`}>Motion graphics</p>
+            <h2 id="motion-title" className={`${m.title} ${m.rise}`}>Designed to move.</h2>
+            <p className={`${m.text} ${m.rise}`}>An original 2D motion graphics piece in which BMW-inspired vector shapes, lines and colour come to life.</p>
+            <div className={`${m.frame} ${m.rise}`}>
+              <video className={m.video} controls playsInline preload="metadata" aria-label="BMW 2D motion graphics video">
+                <source src="/bmw-motion-graphics.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </div>
+          </div>
         </section>
 
         <section id="gallery" className="gallery">

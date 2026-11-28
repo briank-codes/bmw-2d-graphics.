@@ -123,6 +123,7 @@ export default function Page() {
       {open && (
         <div className="drawer" onClick={() => setOpen(false)}>
           {LINKS.map(([l, h]) => <a key={h} href={h}>{l}</a>)}
+          <a href="/project-information">Group Details</a>
         </div>
       )}
 
@@ -197,7 +198,10 @@ export default function Page() {
 
       <footer className="footer">
         <Roundel size={40} />
-        <nav aria-label="Footer">{LINKS.map(([l, h]) => <a key={h} href={h}>{l}</a>)}</nav>
+        <nav aria-label="Footer">
+          {LINKS.map(([l, h]) => <a key={h} href={h}>{l}</a>)}
+          <a href="/project-information">Group Details</a>
+        </nav>
         <p>© 2026 BMW 2D Graphics. A university design project, not affiliated with BMW AG. Photography via Unsplash and Pexels.</p>
       </footer>
     </>
